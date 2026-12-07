@@ -1,0 +1,14 @@
+{
+  "name": "hearth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local chatbot that streams replies from Llama 3.2 through Ollama.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
